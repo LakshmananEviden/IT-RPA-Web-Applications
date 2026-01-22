@@ -1,0 +1,6 @@
+@MailtoTender_HostAddress = http://localhost:5070
+
+GET {{MailtoTender_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
